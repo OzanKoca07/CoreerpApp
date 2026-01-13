@@ -1,0 +1,30 @@
+# ---- Genel ----
+.DS_Store
+Thumbs.db
+*.log
+
+# ---- IDE ----
+.vscode/
+.idea/
+*.iml
+
+# ---- Backend (coreerp - Maven/Spring Boot varsayımı) ----
+coreerp/target/
+coreerp/.classpath
+coreerp/.project
+coreerp/.settings/
+
+# Eğer Gradle kullanıyorsan:
+coreerp/.gradle/
+coreerp/build/
+
+# ---- Frontend (coreerpf - Node/Vite/React) ----
+coreerpf/node_modules/
+coreerpf/dist/
+coreerpf/.env.local
+coreerpf/.env.development.local
+coreerpf/.env.test.local
+coreerpf/.env.production.local
+
+# ---- OS ----
+*.swp
